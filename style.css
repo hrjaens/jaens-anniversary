@@ -24,3 +24,7 @@ main>footer{color:#f6e5db;padding:65px 25px;}
 .hero .curtain,.opening .curtain{background-image:url('assets/silk-left.webp'),url('assets/silk-right.webp'),url('assets/drapery.svg');background-position:left center,right center,center;background-size:18% 100%,18% 100%,cover;background-repeat:no-repeat;}
 .hero-content{width:min(100%,650px);padding:55px 40px;}.hero-logo{width:min(100%,390px);}
 @media(max-width:600px){main{background-attachment:scroll}main>section{padding:22px 12px;}main>section>div{padding:45px 22px;border-radius:55px 55px 22px 22px / 42px 42px 22px 22px;outline-offset:-6px;}main>section>div::before,main>section>div::after{width:75px;height:90px;}main>section .outfitgrid{gap:6px;}main>section .outfitgrid figcaption{font-size:13px;}main>section .count{gap:5px;}main>section .count small{font-size:9px;}.hero-content{padding:35px 22px;}.hero .curtain,.opening .curtain{background-size:15% 100%,15% 100%,cover;}}
+.detail strong {
+    font-family: 'Montserrat', Arial, sans-serif !important;
+    font-weight: 500 !important;
+}
