@@ -33,14 +33,98 @@
  #dress-code .warm-swatches.complementary{max-width:220px;margin:auto}
  #dress-code .warm-swatches li{font-size:12px}
 }
+</style><style id="luxury-warm-background-theme">
+/* Luxury Warm-Toned Elegance — decorative-only update, no event or script changes. */
+:root{--maroon:#6b1d2c;--gold:#d4af37;--pink:#f4c2c2;--ivory:#fff7ee;--ink:#49202b;--warm-cream:#f7e8d6;--terracotta:#c66b4c}
+body{background:#340916}
+main{background:#400d1c}
+.opening,.hero{background:#400d1c;color:#fff1d8}
+.opening .curtain,.hero .curtain{background:#400d1c url('warm-bg-cover.webp') center center/cover no-repeat}
+.opening .curtain::after,.hero .curtain::after{display:none}
+.opening .cover,.hero .hero-content{background:radial-gradient(ellipse at center top,#fff8ef,#f7e8d6);color:#6b1d2c;border:1px solid #d4af37;outline:1px solid #d8b88a;outline-offset:-7px;box-shadow:0 18px 65px #20000899;border-radius:47% 47% 14px 14px / 10% 10% 14px 14px}
+.opening .cover{padding:34px 22px 27px;max-width:410px}
+.opening .cover h2{font-size:clamp(32px,7.9vw,42px);margin:8px auto}
+.opening .cover .eyebrow{color:#6b1d2c}
+.opening .mail{height:clamp(170px,31svh,220px);margin:30px auto 18px;max-width:325px;background:#f7e8d6;box-shadow:0 12px 32px #6b1d2c44}
+.opening .mail .flap{background:linear-gradient(150deg,#fff6e6,#dfc3a4);filter:drop-shadow(0 2px 0 #c4a178)}
+.opening .mail .pocket{background:linear-gradient(135deg,#f8e4ce,#fff3e3 55%,#d4ad89)}
+.opening .mail .seal{background:radial-gradient(circle at 35% 25%,#b44c64,#6b1d2c 73%);color:#f6d58c;border-color:#c9a34f;box-shadow:0 3px 10px #6b1d2c80}
+.opening .mail .insert img{max-height:100%;height:170px;max-width:100%;object-fit:contain}
+.opening .goldbtn{border:1px solid #d4af37;background:#6b1d2c;color:#fff7ee;padding:12px 26px}
+.hero .hero-content{width:min(100%,630px);padding:46px clamp(24px,6vw,56px) 36px}
+.hero .hero-logo{max-width:390px}
+.hero .rule{background:linear-gradient(90deg,transparent,#d4af37,transparent)}
+/* The photo corners are kept behind the content; the central part stays readable. */
+main>section{background:linear-gradient(110deg,#420a1e,#6b1d2c 48%,#420a1e);padding:26px clamp(15px,8vw,110px);color:#6b1d2c}
+main>section::before{background:linear-gradient(90deg,#360815,#6b1d2c 50%,#360815);z-index:-2}
+main>section>div{--art:url('warm-bg-cream.webp');--panel:#f7e8d6;isolation:isolate;position:relative;overflow:hidden;max-width:860px;background:radial-gradient(ellipse at 50% 42%,#fff9f2 18%,var(--panel) 98%);outline:none;border:1px solid #d4af37;box-shadow:0 12px 38px #27000d55;border-radius:18px;padding:clamp(58px,8vw,96px) clamp(22px,8vw,86px)}
+main>section.rose>div{background:radial-gradient(ellipse at 50% 42%,#fffbf4 18%,var(--panel) 98%)}
+main>section>div::before,main>section>div::after{content:'';position:absolute;inset:auto 0;width:100%;height:clamp(105px,25vw,215px);background-image:var(--art);background-size:100% auto;background-repeat:no-repeat;z-index:-1;pointer-events:none;transform:none;opacity:1;mask-image:none}
+main>section>div::before{top:0;background-position:center top;mask-image:linear-gradient(to bottom,#000 0%,#000 35%,transparent 100%)}
+main>section>div::after{bottom:0;background-position:center bottom;mask-image:linear-gradient(to top,#000 0%,#000 35%,transparent 100%)}
+main>section>div>*{position:relative;z-index:1}
+main>section .eyebrow{font-size:10px;letter-spacing:.23em;color:#6b1d2c}
+main>section h2{color:#6b1d2c}
+main>section .reveal>p{color:#49202b}
+main>section .signature{color:#6b1d2c}
+main>section .ornament{color:#b48632}
+main>section .btn{background:#6b1d2c;color:#fff7ee;border-color:#b98b4b}
+#countdown>div,#welcome>div{--art:url('warm-bg-blush.webp');--panel:#f7e8d6}
+#countdown>div{padding-top:clamp(65px,10vw,110px);padding-bottom:clamp(80px,12vw,125px)}
+#countdown .count{gap:7px;max-width:500px}
+#countdown .count div{background:#fff6eced;border:1px solid #b88c4a;border-radius:10px;color:#6b1d2c}
+#countdown .count strong{font-family:Georgia,serif;font-weight:500}
+#event-details>div{--art:url('warm-bg-cream.webp');--panel:#f7e8d6;padding-top:clamp(70px,11vw,126px);padding-bottom:clamp(70px,11vw,126px)}
+#event-details .detail strong{color:#6b1d2c;line-height:1.06;max-width:100%;font-variant-numeric:tabular-nums}
+#highlights>div{--art:url('warm-bg-terracotta.webp');--panel:#f4c2c2;background:radial-gradient(ellipse at 50% 42%,#fff3ef 14%,#f6cecb 93%)}
+#highlights .timeline{border:0;padding:0;margin:25px auto 12px;max-width:540px}
+#highlights .timeline article{display:grid;grid-template-columns:68px minmax(0,1fr);align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #b78a5677}
+#highlights .timeline article::before{display:none}
+#highlights .timeline small{display:block;background:#6b1d2c;color:#fff7ee;border-radius:7px;text-align:center;line-height:1.3;padding:5px 3px;font-size:12px;font-weight:600}
+#highlights .timeline h3{margin:0;font-size:clamp(18px,4.2vw,25px);line-height:1.2;color:#6b1d2c}
+#dress-code .warm-guide{--art:url('warm-bg-cream.webp');--panel:#f7e8d6;padding-top:clamp(65px,9vw,90px);padding-bottom:clamp(65px,9vw,90px)}
+#dress-code .warm-guide::before,#dress-code .warm-guide::after{height:clamp(86px,20vw,150px);opacity:.8}
+#dress-code .warm-guide .warm-closing,#dress-code .warm-guide .warm-signature{color:#6b1d2c}
+#rsvp-section{background:#400d1c;padding:53px 18px 52px}
+#rsvp-section::before{background:linear-gradient(180deg,#34051530,#380b1ddd 50%,#34051530),url('warm-bg-cover.webp') center center/cover no-repeat}
+#rsvp-section>div{background:transparent;border:none;box-shadow:none;overflow:visible;padding:15px 0;color:#fff4df;max-width:580px}
+#rsvp-section>div::before,#rsvp-section>div::after{display:none}
+#rsvp-section .eyebrow,#rsvp-section h2,#rsvp-section .reveal>p{color:#fff2df;text-shadow:0 2px 6px #21000b80}
+#rsvp-section h2{color:#f5d283;font-size:clamp(48px,10vw,68px)}
+#rsvp-section form{background:radial-gradient(ellipse at 50% 35%,#fffaf3,#f7e8d6);border:1px solid #d4af37;border-radius:17px;box-shadow:0 18px 38px #23000c77;color:#6b1d2c;padding:22px clamp(17px,5vw,36px);max-width:510px}
+#rsvp-section input,#rsvp-section select,#rsvp-section textarea{background:#fffbf4;border-color:#c5a584;color:#49202b;border-radius:7px}
+#rsvp-section fieldset{border-color:#c5a584;border-radius:7px}
+main>footer{background:#400d1c;color:#fff3e2;padding:65px 25px}
+main>footer::before{background:linear-gradient(0deg,#380a1dcc,#380a1d9c),url('warm-bg-cover.webp') center 75%/cover no-repeat}
+main>footer .ornament{color:#e6bf66}
+@media(max-width:600px){
+ .opening{padding:14px}
+ .opening .cover{padding:27px 15px 22px}
+ .opening .cover .eyebrow{font-size:9px}
+ .opening .cover p{margin:9px auto}
+ .opening .mail{margin:24px auto 14px}
+ .hero .hero-content{padding:38px 20px 28px}
+ main>section{padding:14px 9px}
+ main>section>div{padding:67px 20px 73px;border-radius:12px}
+ main>section>div::before,main>section>div::after{height:110px}
+ main>section .eyebrow{font-size:10px}
+ #countdown>div{padding:67px 15px 76px}
+ #event-details>div{padding:80px 19px}
+ #highlights>div{padding:75px 18px 80px}
+ #dress-code .warm-guide{padding:68px 12px 66px}
+ #dress-code .warm-guide::before,#dress-code .warm-guide::after{height:82px}
+ #rsvp-section{padding:50px 14px}
+}
+@media(max-height:630px) and (max-width:600px){.opening .cover{padding:16px 13px 15px}.opening .mail{height:155px;margin:16px auto 12px}.opening .cover h2{font-size:31px}.opening .mail .insert img{height:130px}}
+
 </style></head><body>
 <div id="envelope" class="opening"><div class="curtain"></div><div class="cover"><p class="eyebrow">YOU ARE CORDIALLY INVITED</p><h2>Jaens Enterprises</h2><p>16th Anniversary · Growing with Grace</p><div class="mail"><div class="insert"><img src="assets/logo-anniversary.webp" alt="Official anniversary logo"></div><div class="flap"></div><div class="pocket"></div><button id="open" class="seal" aria-label="Open invitation">JE</button></div><button id="openText" class="goldbtn">Open Invitation</button></div></div>
 <main id="main" inert><header class="hero"><div class="curtain"></div><div class="hero-content"><p class="eyebrow">YOU ARE CORDIALLY INVITED</p><h1 class="logo-heading"><img class="hero-logo" src="assets/logo-anniversary.webp" alt="Jaens Enterprises 16th Anniversary — Growing with Grace"></h1><p class="signature">The Art of Wellbeing</p><div class="rule"></div><p>Monday · 01 February 2027</p><a class="scroll" href="#countdown">Discover the celebration ↓</a></div></header>
 <section id="countdown" class="light"><div class="reveal"><p class="eyebrow">THE CELEBRATION BEGINS IN</p><h2>Counting the moments</h2><div class="count"><div><strong id="days">—</strong><small>Days</small></div><div><strong id="hours">—</strong><small>Hours</small></div><div><strong id="minutes">—</strong><small>Minutes</small></div><div><strong id="seconds">—</strong><small>Seconds</small></div></div></div></section>
-<section class="rose"><div class="reveal"><p class="eyebrow">A CELEBRATION OF OUR JOURNEY</p><h2>A Message for You</h2><p>Sixteen years of growth, dedication, and meaningful connections.</p><p>Every milestone we have reached is a reflection of the passion, commitment, and togetherness of those who have been part of our journey.</p><p>With heartfelt gratitude, we invite you to celebrate this special occasion as we honor our journey, embrace the present, and look forward to a brighter future.</p><div class="ornament">✦</div><p class="signature">The Art of Wellbeing</p></div></section>
-<section class="light"><div class="reveal"><p class="eyebrow">SAVE THE DATE</p><h2>Event Details</h2><div class="detail"><span>MONDAY</span><strong style="font-family:Arial,sans-serif;font-weight:400;">01</strong><span>FEBRUARY 2027</span></div><p>16.00–22.00 WITA</p><h3>HARRIS Hotel &amp; Conventions Denpasar – Bali</h3><p>Jl. Cokroaminoto No.23–25, Pemecutan Kaja, Kec. Denpasar Utara, Kota Denpasar, Bali</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=HARRIS+Hotel+%26+Conventions+Denpasar+Bali">View Location ↗</a></div></section>
-<section class="dark"><div class="reveal"><p class="eyebrow">AN EVENING TO REMEMBER</p><h2>Event Highlights</h2><div id="rundown" class="timeline"></div></div></section>
+<section id="welcome" class="rose"><div class="reveal"><p class="eyebrow">A CELEBRATION OF OUR JOURNEY</p><h2>A Message for You</h2><p>Sixteen years of growth, dedication, and meaningful connections.</p><p>Every milestone we have reached is a reflection of the passion, commitment, and togetherness of those who have been part of our journey.</p><p>With heartfelt gratitude, we invite you to celebrate this special occasion as we honor our journey, embrace the present, and look forward to a brighter future.</p><div class="ornament">✦</div><p class="signature">The Art of Wellbeing</p></div></section>
+<section id="event-details" class="light"><div class="reveal"><p class="eyebrow">SAVE THE DATE</p><h2>Event Details</h2><div class="detail"><span>MONDAY</span><strong style="font-family:Arial,sans-serif;font-weight:400;">01</strong><span>FEBRUARY 2027</span></div><p>16.00–22.00 WITA</p><h3>HARRIS Hotel &amp; Conventions Denpasar – Bali</h3><p>Jl. Cokroaminoto No.23–25, Pemecutan Kaja, Kec. Denpasar Utara, Kota Denpasar, Bali</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=HARRIS+Hotel+%26+Conventions+Denpasar+Bali">View Location ↗</a></div></section>
+<section id="highlights" class="dark"><div class="reveal"><p class="eyebrow">AN EVENING TO REMEMBER</p><h2>Event Highlights</h2><div id="rundown" class="timeline"></div></div></section>
 <section class="light" id="dress-code" aria-labelledby="warm-title"><div class="reveal warm-guide"><p class="eyebrow">THE CELEBRATION ATTIRE</p><h2 id="warm-title">Dress Code</h2><p class="warm-subtitle">Elegant in Warm Tones</p><h3 class="warm-group-title">Ladies</h3><div class="warm-grid"><figure class="warm-card"><a href="warm-outfit-1.webp" target="_blank" rel="noopener" aria-label="View Elegant Dress in full size"><img src="warm-outfit-1.webp" alt="Maroon one-shoulder satin dress and maroon heels" width="1024" height="1536" loading="lazy" decoding="async"></a><figcaption>Elegant Dress</figcaption></figure><figure class="warm-card"><a href="warm-outfit-2.webp" target="_blank" rel="noopener" aria-label="View Elegant Two-Piece in full size"><img src="warm-outfit-2.webp" alt="Baby pink satin blouse, maroon skirt and warm cream sash and heels" width="1024" height="1536" loading="lazy" decoding="async"></a><figcaption>Elegant Two-Piece</figcaption></figure><figure class="warm-card"><a href="warm-outfit-3.webp" target="_blank" rel="noopener" aria-label="View Modern Jumpsuit in full size"><img src="warm-outfit-3.webp" alt="Terracotta belted jumpsuit and maroon heels" width="1024" height="1536" loading="lazy" decoding="async"></a><figcaption>Modern Jumpsuit</figcaption></figure></div><h3 class="warm-group-title">Gentlemen</h3><div class="warm-grid"><figure class="warm-card"><a href="warm-outfit-4.webp" target="_blank" rel="noopener" aria-label="View Smart Casual in full size"><img src="warm-outfit-4.webp" alt="Terracotta short-sleeve shirt and warm cream trousers" width="1024" height="1536" loading="lazy" decoding="async"></a><figcaption>Smart Casual</figcaption></figure><figure class="warm-card"><a href="warm-outfit-5.webp" target="_blank" rel="noopener" aria-label="View Semi-Formal in full size"><img src="warm-outfit-5.webp" alt="Maroon long-sleeve shirt and warm cream trousers" width="1024" height="1536" loading="lazy" decoding="async"></a><figcaption>Semi-Formal</figcaption></figure><figure class="warm-card"><a href="warm-outfit-6.webp" target="_blank" rel="noopener" aria-label="View Formal Elegance in full size"><img src="warm-outfit-6.webp" alt="Maroon suit and baby pink shirt" width="1024" height="1536" loading="lazy" decoding="async"></a><figcaption>Formal Elegance</figcaption></figure></div><fieldset class="warm-palette"><legend>Color Palette</legend><div class="warm-palette-groups"><div class="warm-palette-group"><h4>Main Colors</h4><ul class="warm-swatches"><li><span class="warm-swatch" style="--tone:#F4C2C2" aria-hidden="true"></span><span>Baby Pink</span><span class="warm-hex">#F4C2C2</span></li><li><span class="warm-swatch" style="--tone:#C66B4C" aria-hidden="true"></span><span>Terracotta</span><span class="warm-hex">#C66B4C</span></li><li><span class="warm-swatch" style="--tone:#6B1D2C" aria-hidden="true"></span><span>Maroon</span><span class="warm-hex">#6B1D2C</span></li></ul></div><div class="warm-palette-group"><h4>Complementary Colors</h4><ul class="warm-swatches complementary"><li><span class="warm-swatch" style="--tone:#F7E8D6" aria-hidden="true"></span><span>Warm Cream</span><span class="warm-hex">#F7E8D6</span></li><li><span class="warm-swatch" style="--tone:#D4AF37" aria-hidden="true"></span><span>Champagne Gold</span><span class="warm-hex">#D4AF37</span></li></ul></div></div></fieldset><p class="warm-closing">Celebrate in your own style with elegant warm-toned attire.</p><p class="warm-signature">Dress with elegance, celebrate with grace.</p><div id="outfits" hidden aria-hidden="true"></div></div></section>
 <section id="gallerySection" class="rose" hidden><div><h2>Our Journey</h2><div id="gallery" class="gallery"></div></div></section>
-<section class="rose"><div class="reveal"><p class="eyebrow">KINDLY RESPOND</p><h2>RSVP</h2><p>Your presence would make our celebration even more meaningful.</p><p>Kindly confirm your attendance by <strong>15 January 2027</strong>.</p><form id="rsvp"><label>Full Name *<input name="name" required maxlength="120" autocomplete="name" placeholder="Enter your full name"></label><label id="outletLabel">Outlet *<select name="outlet" id="outlet"><option value="">Select outlet</option></select></label><label id="companyLabel">Company / Community (Optional)<input name="company" maxlength="120" placeholder="Company, community or personal guest"></label><fieldset><legend>Attendance Confirmation *</legend><label class="radio"><input type="radio" name="attendance" value="Hadir" required> Joyfully Accept (Hadir)</label><label class="radio"><input type="radio" name="attendance" value="Tidak Hadir" required> Regretfully Decline (Tidak Hadir)</label></fieldset><label>Message &amp; Wishes (Optional)<textarea name="message" maxlength="1000" rows="3" placeholder="Share your wishes..."></textarea></label><button class="btn" type="submit">Submit Confirmation</button><p id="rsvpStatus" role="status"></p></form></div></section>
+<section id="rsvp-section" class="rose"><div class="reveal"><p class="eyebrow">KINDLY RESPOND</p><h2>RSVP</h2><p>Your presence would make our celebration even more meaningful.</p><p>Kindly confirm your attendance by <strong>15 January 2027</strong>.</p><form id="rsvp"><label>Full Name *<input name="name" required maxlength="120" autocomplete="name" placeholder="Enter your full name"></label><label id="outletLabel">Outlet *<select name="outlet" id="outlet"><option value="">Select outlet</option></select></label><label id="companyLabel">Company / Community (Optional)<input name="company" maxlength="120" placeholder="Company, community or personal guest"></label><fieldset><legend>Attendance Confirmation *</legend><label class="radio"><input type="radio" name="attendance" value="Hadir" required> Joyfully Accept (Hadir)</label><label class="radio"><input type="radio" name="attendance" value="Tidak Hadir" required> Regretfully Decline (Tidak Hadir)</label></fieldset><label>Message &amp; Wishes (Optional)<textarea name="message" maxlength="1000" rows="3" placeholder="Share your wishes..."></textarea></label><button class="btn" type="submit">Submit Confirmation</button><p id="rsvpStatus" role="status"></p></form></div></section>
 <footer class="dark"><div class="ornament">✦</div><h2>With gratitude</h2><p>We look forward to celebrating with you.</p><p class="signature">Jaens Enterprises</p><small>The Art of Wellbeing</small></footer></main><button id="music" class="music" hidden aria-label="Play music" aria-pressed="false">♫</button><audio id="audio" loop preload="none"></audio></body></html>
